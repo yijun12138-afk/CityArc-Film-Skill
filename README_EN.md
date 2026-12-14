@@ -4,7 +4,7 @@
 
 **One place. A thousand stories. One arc.**
 
-[Download skill](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/cityarc-film.zip) · [Wuzhou film](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Wuzhou.mp4) · [Hangzhou film](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Hangzhou.mp4) · [中文](README.md)
+[Download skill](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/cityarc-film.zip) · [Wuzhou film](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Wuzhou.mp4) · [Hangzhou film](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Hangzhou.mp4) · [中文](README.md)
 
 </div>
 
@@ -18,7 +18,7 @@ The default film runs **20.05 seconds at 60 fps**. Each project delivers a 2560�
 
 ## Install and ask
 
-Unzip the [small skill package](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/cityarc-film.zip) into [Codex user skills](https://developers.openai.com/codex/skills/) at `~/.agents/skills/` or [Claude Code personal skills](https://code.claude.com/docs/en/skills) at `~/.claude/skills/`. The resulting path should end in `cityarc-film/SKILL.md`.
+Unzip the [small skill package](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/cityarc-film.zip) into [Codex user skills](https://developers.openai.com/codex/skills/) at `~/.agents/skills/` or [Claude Code personal skills](https://code.claude.com/docs/en/skills) at `~/.claude/skills/`. The resulting path should end in `cityarc-film/SKILL.md`.
 
 Alternatively, clone the complete examples and install from the repository.
 
@@ -61,7 +61,7 @@ python -m venv .venv
 - Use `requirements.txt` and `--engine cpu --size draft` for a portable 640×360 test with simpler lighting, motion and geometry. Use `--engine gl` for the full OpenGL 3.3 compositor. Pass the same engine to proof and render.
 - Set `CITYARC_FONT` to a CJK font path if auto-detection fails. Set `IMAGEIO_FFMPEG_EXE` to your FFmpeg binary if your platform lacks a bundled encoder.
 - `new` creates a storyboard scaffold. Edit it with researched subjects and bilingual labels, run `prompts`, provide images at the requested paths, run `check` and inspect `proof`. The [skill](cityarc-film/SKILL.md) walks an agent through this workflow.
-- `--audio music.wav --sync` uses local attacks to nudge interior cuts. `--audio reference.mp4 --start 2.84` extracts a local excerpt. The default track *Crossing* uses [sample-free synthesis](cityarc-film/scripts/music.py). The original reference recording and its music are excluded.
+- `--audio music.wav --sync` uses local attacks to nudge interior cuts. `--audio reference.mp4 --start 2.84` extracts a local excerpt. Without an override, all cities use the same [reference music](cityarc-film/assets/reference.m4a) as the original Wuzhou cut. The renderer copies the 48 kHz stereo AAC stream and compares decoded audio samples in both exports. The skill includes the excerpt and preserves all 39 shot timings.
 - The renderer caches individual shots in the destination's .cityarc folder. Use `--replace` to update your own outputs. Check the report, captions, local accuracy and loop seam before delivery.
 
 ## Inside two productions

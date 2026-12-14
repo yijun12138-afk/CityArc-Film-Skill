@@ -4,7 +4,7 @@
 
 **一座城，千种风物，藏进同一道弧里。**
 
-[下载 Skill](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/cityarc-film.zip)　·　[梧州成片](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Wuzhou.mp4)　·　[杭州成片](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Hangzhou.mp4)　·　[English](README_EN.md)
+[下载 Skill](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/cityarc-film.zip)　·　[梧州成片](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Wuzhou.mp4)　·　[杭州成片](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Hangzhou.mp4)　·　[English](README_EN.md)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 <img src="examples/wuzhou/film.gif" alt="梧州篇动态预览，白塔、醒狮、西江撒网、骑楼亮灯与六堡茶" width="600">
 
-*梧州篇 · 无声 GIF 预览 · [带声音的 1080p 版本](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Wuzhou.mp4)*
+*梧州篇 · 无声 GIF 预览 · [带声音的 1080p 版本](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Wuzhou.mp4)*
 
 </div>
 
@@ -36,7 +36,7 @@
 
 ## 安装
 
-**直接下载**　解压 [cityarc-film.zip](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/cityarc-film.zip)，把里面的 `cityarc-film` 文件夹放进 [Codex 的用户技能目录](https://developers.openai.com/codex/skills/) `~/.agents/skills/` 或 [Claude Code 的个人技能目录](https://code.claude.com/docs/en/skills) `~/.claude/skills/`。检查路径末尾为 `cityarc-film/SKILL.md`，打开新会话。
+**直接下载**　解压 [cityarc-film.zip](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/cityarc-film.zip)，把里面的 `cityarc-film` 文件夹放进 [Codex 的用户技能目录](https://developers.openai.com/codex/skills/) `~/.agents/skills/` 或 [Claude Code 的个人技能目录](https://code.claude.com/docs/en/skills) `~/.claude/skills/`。检查路径末尾为 `cityarc-film/SKILL.md`，打开新会话。
 
 **从源码安装**　需要 Git、Python 3.10+。在终端执行下面三行。Claude Code 用户把最后一行的 codex 换成 claude。
 
@@ -78,7 +78,7 @@ python3 -m venv .venv
 | 动作 | 醒狮点头，西江撒网，骑楼亮灯 | 雨打伞面，御街亮灯，茶汤入盏 |
 | 形状 | 岑溪红 → 砂糖橘 → 荔枝 | 荷叶 → 杨梅 → 杯沿 → 糖藕 |
 | 工程 | [分镜与底片](examples/wuzhou/) | [分镜与底片](examples/hangzhou/) |
-| 成片 | [Wuzhou.mp4](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Wuzhou.mp4) | [Hangzhou.mp4](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Hangzhou.mp4) |
+| 成片 | [Wuzhou.mp4](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Wuzhou.mp4) | [Hangzhou.mp4](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Hangzhou.mp4) |
 
 <details>
 <summary>展开梧州 39 镜分镜墙</summary>
@@ -98,9 +98,9 @@ python3 -m venv .venv
 
 - **匹配剪辑**　测量底片的弧顶和两侧高度，再将微距表面投影到统一的弧线上。山水和建筑保留本身的透视。详见 [构图与地方调研](cityarc-film/references/direction.md)。
 - **场景联动**　OpenGL 双通道合成。第一遍绘制水波、光粒、液柱、飞鸟或网具，第二遍完成调色、颗粒和字幕。[效果词典](cityarc-film/references/effects.md) 记录了每个动作对底片的要求。
-- **声音**　默认曲《Crossing》由 [合成器](cityarc-film/scripts/music.py) 生成，不含外部采样。用 `--audio music.wav --sync` 让剪辑点就近对齐起音，或用 `--audio reference.mp4 --start 2.84` 从本地参考片截取音频。公开版不含参考录屏及其音乐。
+- **声音**　梧州、杭州和所有新城市共用[梧州篇原版音轨](cityarc-film/assets/reference.m4a)。默认直接复制 48 kHz AAC 立体声，保留 39 镜切点。主片、分享版都在导出后逐采样比对。只有明确要换曲时才用下列选项。用 `--audio music.wav --sync` 让剪辑点就近对齐起音，或用 `--audio reference.mp4 --start 2.84` 从本地参考片截取音频。默认音轨已随 Skill 打包，无需下载参考视频。
 - **验收**　逐镜缓存、双版本全片解码、音频时长与电平、黑帧、冻结、镜内亮度突变、首尾差异。智能体还需查看实际画面，确认地域归属、读字和动作。
-- **运行记录**　v1.0.0 在 Windows 上用 NVIDIA OpenGL 完成两套 1440p 全片与 1080p 分享版，也验证了 CPU 草稿。其他系统及 Claude Code 的完整生成链路尚未实测。
+- **运行记录**　v1.0.1 在 Windows 上用 NVIDIA OpenGL 完成两套 1440p 全片与 1080p 分享版，也验证了 CPU 草稿。其他系统及 Claude Code 的完整生成链路尚未实测。
 
 ## 常见问题
 
@@ -112,4 +112,4 @@ python3 -m venv .venv
 
 ## 开源与署名
 
-项目灵感来自 Anthropic 品牌短片的弧形构图，为独立社区创作。代码、文档和原创合成乐谱以 [MIT](LICENSE) 发布。示例图像由 AI 生成，建筑与地理关系为艺术化表达。[素材说明](ASSETS.md) 记录来源与使用范围。欢迎按 [贡献指南](CONTRIBUTING.md) 增加自己的城市或动作。
+项目灵感来自 Anthropic 品牌短片的弧形构图，为独立社区创作。代码和文档以 [MIT](LICENSE) 发布。示例图像由 AI 生成，建筑与地理关系为艺术化表达。[素材说明](ASSETS.md) 记录来源与使用范围。欢迎按 [贡献指南](CONTRIBUTING.md) 增加自己的城市或动作。

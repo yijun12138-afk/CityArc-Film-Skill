@@ -42,16 +42,8 @@ def render(args,root,board):
         raise FileExistsError("Use a new output folder or --replace for an intentional update")
     cache=out/".cityarc"/hashlib.sha256(name.encode()).hexdigest()[:14]
     cache.mkdir(parents=True,exist_ok=True)
-    if args.audio:
-        audio=music.local_track(args.audio,args.start)
-        credit="本地音频 · "+args.audio.name
-    else:
-        if args.start or args.sync:
-            raise ValueError("--start and --sync need --audio")
-        audio=music.crossing()
-        credit="Crossing · CityArc"
-    cuts=music.sync(audio) if args.sync else CUTS
-    music.save(cache/"track.wav",audio)
+    audio_file,audio,credit,cuts=music.prepare(cache,args.audio,args.start,args.sync)
+    print("Music:",credit,flush=True)
     write(cache/"timing.json",cuts)
     size=SIZES[args.size]
     engine=renderer.create(args.engine,size,root,shots,cuts)
@@ -74,7 +66,7 @@ def render(args,root,board):
             engine.prepare(i)
             encode(file,engine,a,b)
     print("Exporting and checking both cuts...",flush=True)
-    reports=delivery.finish(cache,paths,out,name,*size,cuts,shots,engine.name,audio,credit,args.replace)
+    reports=delivery.finish(cache,paths,out,name,*size,cuts,shots,engine.name,audio,credit,args.replace,audio_file)
     write(cache/"report.json",reports)
     print(engine.name,out, reports)
 

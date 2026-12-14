@@ -64,8 +64,20 @@ class Tests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 sb.check(bad,root)
 
-    def test_score_and_sync(self):
-        a=music.crossing()
+    def test_bundled_reference(self):
+        path,pcm,credit,cuts=music.prepare(self.base)
+        self.assertEqual(path,music.REFERENCE)
+        self.assertEqual(credit,music.REFERENCE_CREDIT)
+        self.assertEqual(cuts,sb.CUTS)
+        self.assertFalse((self.base/"track.wav").exists())
+        self.assertLess(abs(len(pcm)-music.LENGTH),1024)
+        self.assertEqual(pcm.shape[1],2)
+        self.assertTrue(np.max(abs(pcm))>.2)
+        with self.assertRaises(ValueError):
+            music.prepare(self.base,snap=True)
+
+    def test_custom_audio_and_sync(self):
+        a=music.local_track(music.REFERENCE,0)*.5
         self.assertEqual(a.shape,(962400,2))
         self.assertTrue(0.2<np.max(abs(a))<1)
         self.assertLess(np.std(a[16*48000+24000:17*48000]),.5*np.std(a[:48000]))
@@ -78,6 +90,10 @@ class Tests(unittest.TestCase):
             music.save(self.base/"silent.wav",np.zeros_like(a))
         file=self.base/"test.wav"
         music.save(file,a)
+        wav,_,_,snapped=music.prepare(self.base,file,snap=True)
+        self.assertEqual(wav,self.base/"track.wav")
+        self.assertTrue(wav.is_file())
+        self.assertEqual(snapped[-3:],[945,1051,1203])
         self.assertTrue(np.allclose(music.local_track(file,0),a,atol=.0001))
         with self.assertRaises(ValueError):
             music.local_track(file,2)

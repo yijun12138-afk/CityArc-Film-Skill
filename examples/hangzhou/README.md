@@ -2,7 +2,7 @@
 
 三潭印月开场。雨打纸伞、富春江撒网，御街由线稿亮起。近处从荷叶滚到杯沿，远处从千岛湖转回钱塘江。第 37、38 镜刻意共用底片完成由线稿到城市亮灯的转变。
 
-[播放版 MP4](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.0/Hangzhou.mp4) · [分镜数据](storyboard.json) · [原始提示词](prompts.json) · [素材说明](../../ASSETS.md)
+[播放版 MP4](https://github.com/yijun12138-afk/CityArc-Film-Skill/releases/download/v1.0.1/Hangzhou.mp4) · [分镜数据](storyboard.json) · [原始提示词](prompts.json) · [素材说明](../../ASSETS.md)
 
 ![杭州 39 镜](preview.jpg)
 

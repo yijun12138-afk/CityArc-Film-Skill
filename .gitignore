@@ -15,6 +15,7 @@ build/
 *.mp4
 *.wav
 *.m4a
+!cityarc-film/assets/reference.m4a
 *.zip
 .DS_Store
 Thumbs.db

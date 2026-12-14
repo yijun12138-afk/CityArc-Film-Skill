@@ -8,13 +8,14 @@ from urllib.parse import quote
 import numpy as np
 from imageio_ffmpeg import get_ffmpeg_exe
 from storyboard import FPS,N
+from music import REFERENCE
 
 FF=get_ffmpeg_exe()
 
 def run(*args):
     subprocess.run([FF,"-hide_banner","-v","error","-nostdin","-y",*map(str,args)],check=True)
 
-def validate(file,cuts,size):
+def validate(file,cuts,size,expected=None):
     cmd=[FF,"-hide_banner","-nostdin","-xerror","-i",str(file)]
     p=subprocess.run(cmd+["-vf","scale=160:90,format=gray","-f","rawvideo","-"],
                      stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True)
@@ -27,6 +28,8 @@ def validate(file,cuts,size):
         raise ValueError(f"Expected {N} frames, found {len(frames)}")
     track=subprocess.check_output(cmd+["-v","error","-vn","-f","f32le","-"])
     sound=np.frombuffer(track,dtype="<f4").reshape(-1,2)
+    if expected is not None and not np.array_equal(sound,expected):
+        raise ValueError(f"Reference audio mismatch in {file.name}")
     rms=np.sqrt(np.mean(sound**2))
     if abs(len(sound)/48000-N/FPS)>.045 or not np.isfinite(rms) or rms<.0001:
         raise ValueError("Audio duration, silence or non-finite samples")
@@ -41,6 +44,7 @@ def validate(file,cuts,size):
     flashes=np.flatnonzero(np.abs(np.diff(light))>60)+1
     weak=[int(i) for i in edges if delta[i-1]<4]
     return dict(frames=N,size=list(size),fps=FPS,audio_seconds=round(len(sound)/48000,4),
+                reference_pcm_match=True if expected is not None else None,
                 dbfs=round(float(20*np.log10(rms)),2),loop_delta=round(loop,3),review_weak_cuts=weak,
                 review_flashes=sorted(map(int,set(flashes)-set(edges))),black_frames=0,freezes=0)
 
@@ -85,20 +89,22 @@ def cue_sheet(movie,folder,shots,cuts,mode,artist,report,audio):
     dest.write_text(doc,encoding="utf8")
     return dest
 
-def finish(cache,files,out,name,w,h,cuts,shots,engine,audio,credit,replace):
+def finish(cache,files,out,name,w,h,cuts,shots,engine,audio,credit,replace,audio_file):
     concat=cache/"list.txt"
     concat.write_text("".join(f"file '{f.name}'\n" for f in files),encoding="ascii")
     movie=cache/(name+".mp4")
     share=cache/(name+"-分享版.mp4")
     cover=cache/(name+"-封面.jpg")
-    run("-f","concat","-safe","1","-i",concat,"-i",cache/"track.wav","-c:v","copy","-c:a","aac",
-        "-b:a","192k","-movflags","+faststart",movie)
+    expected=audio if audio_file==REFERENCE else None
+    codec=["-c:a","copy"] if expected is not None else ["-c:a","aac","-b:a","192k"]
+    run("-f","concat","-safe","1","-i",concat,"-i",audio_file,"-map","0:v:0","-map","1:a:0",
+        "-c:v","copy",*codec,"-movflags","+faststart",movie)
     sw=min(w,1920)
     sh=sw*9//16
     run("-i",movie,"-vf",f"scale={sw}:{sh}:flags=lanczos","-c:v","libx264","-preset","fast",
         "-crf","21","-maxrate","10M","-bufsize","20M","-threads","10","-c:a","copy","-movflags","+faststart",share)
     run("-ss","18.55","-i",movie,"-frames:v","1","-q:v","1","-update","1",cover)
-    reports=[validate(movie,cuts,(w,h)),validate(share,cuts,(sw,sh))]
+    reports=[validate(movie,cuts,(w,h),expected),validate(share,cuts,(sw,sh),expected)]
     doc=cue_sheet(movie,cache,shots,cuts,engine,credit,reports[0],audio)
     for file in (movie,share,cover,doc):
         target=out/file.name
