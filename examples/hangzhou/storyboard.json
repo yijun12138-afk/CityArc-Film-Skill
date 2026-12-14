@@ -1,0 +1,573 @@
+{
+  "place": "杭州",
+  "english": "HANGZHOU",
+  "sources": [
+    "https://wgly.hangzhou.gov.cn/module/download/downfile.jsp?classid=0&filename=c3ccb4250d3143a09047ee20fbe1170c.pdf",
+    "https://www.hzairport.com/en/cultural/detail/id/10025.html"
+  ],
+  "shots": [
+    {
+      "cn": "杭州",
+      "en": "HANGZHOU",
+      "effect": "lake",
+      "file": "plates/h0.webp",
+      "ink": "light"
+    },
+    {
+      "cn": "余杭·纸伞",
+      "en": "YUHANG · PAPER UMBRELLA",
+      "effect": "rain",
+      "file": "plates/h1.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ],
+      "dx": 0.18
+    },
+    {
+      "cn": "桐庐·富春江",
+      "en": "TONGLU · FUCHUN RIVER",
+      "effect": "cast",
+      "file": "plates/h1.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ]
+    },
+    {
+      "cn": "西湖·茶山",
+      "en": "WEST LAKE · TEA HILLS",
+      "effect": "terraces",
+      "file": "plates/h1.webp",
+      "ink": "dark",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ],
+      "arc": [
+        0.41,
+        0.17
+      ]
+    },
+    {
+      "cn": "杭州·小笼",
+      "en": "HANGZHOU · DUMPLINGS",
+      "effect": "steam",
+      "file": "plates/h4.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ],
+      "arc": [
+        0.36,
+        0.18
+      ]
+    },
+    {
+      "cn": "上城·御街",
+      "en": "SHANGCHENG · IMPERIAL STREET",
+      "effect": "blueprint",
+      "file": "plates/h1.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ]
+    },
+    {
+      "cn": "御街·灯火",
+      "en": "LANTERNS AT DUSK",
+      "effect": "lights",
+      "file": "plates/h1.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ]
+    },
+    {
+      "cn": "曲院风荷",
+      "en": "LOTUS IN THE BREEZE",
+      "effect": "petals",
+      "file": "plates/h2.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ],
+      "arc": [
+        0.39,
+        0.31
+      ]
+    },
+    {
+      "cn": "荷叶·朝露",
+      "en": "MORNING DEW",
+      "effect": "glint",
+      "file": "plates/h2.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ],
+      "arc": [
+        0.54,
+        0.2
+      ]
+    },
+    {
+      "cn": "满陇桂雨",
+      "en": "SWEET OSMANTHUS",
+      "effect": "pollen",
+      "file": "plates/h5.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ],
+      "arc": [
+        0.36,
+        0.26
+      ]
+    },
+    {
+      "cn": "杭州·杨梅",
+      "en": "CHINESE BAYBERRY",
+      "effect": "dew",
+      "file": "plates/h6.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ],
+      "arc": [
+        0.38,
+        0.27
+      ]
+    },
+    {
+      "cn": "西湖·龙井",
+      "en": "LONGJING TEA",
+      "effect": "pour",
+      "file": "plates/h2.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ],
+      "arc": [
+        0.4,
+        0.16
+      ]
+    },
+    {
+      "cn": "桂花糖藕",
+      "en": "SWEET LOTUS ROOT",
+      "effect": "honey",
+      "file": "plates/h2.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ],
+      "arc": [
+        0.36,
+        0.23
+      ]
+    },
+    {
+      "cn": "花港观鱼",
+      "en": "FISH VIEWING AT FLOWER HARBOR",
+      "effect": "water",
+      "file": "plates/h3.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ],
+      "horizon": 0.08
+    },
+    {
+      "cn": "南宋·青瓷",
+      "en": "CELADON",
+      "effect": "mineral",
+      "file": "plates/h4.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ],
+      "arc": [
+        0.435,
+        0.21
+      ]
+    },
+    {
+      "cn": "雷峰夕照",
+      "en": "LEIFENG AT SUNSET",
+      "effect": "eaves",
+      "file": "plates/h3.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ]
+    },
+    {
+      "cn": "拱墅·拱宸桥",
+      "en": "GONGSHU · GONGCHEN BRIDGE",
+      "effect": "water",
+      "file": "plates/h3.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ],
+      "horizon": 0.73
+    },
+    {
+      "cn": "杭州·折扇",
+      "en": "FOLDING FAN",
+      "effect": "stitch",
+      "file": "plates/h5.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ],
+      "arc": [
+        0.37,
+        0.22
+      ]
+    },
+    {
+      "cn": "临安·山核桃",
+      "en": "LIN’AN · HICKORY",
+      "effect": "spice",
+      "file": "plates/h6.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ],
+      "arc": [
+        0.335,
+        0.25
+      ]
+    },
+    {
+      "cn": "杭帮菜·东坡肉",
+      "en": "DONGPO PORK",
+      "effect": "steam",
+      "file": "plates/h4.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ],
+      "arc": [
+        0.36,
+        0.19
+      ]
+    },
+    {
+      "cn": "钱塘·潮涌",
+      "en": "QIANTANG TIDAL BORE",
+      "effect": "surf",
+      "file": "plates/h3.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ],
+      "arc": [
+        0.34,
+        0.18
+      ]
+    },
+    {
+      "cn": "西湖·碧波",
+      "en": "LAKE RIPPLES",
+      "effect": "caustics",
+      "file": "plates/h3.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ]
+    },
+    {
+      "cn": "西溪·火柿",
+      "en": "XIXI · PERSIMMON",
+      "effect": "pollen",
+      "file": "plates/h6.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ],
+      "arc": [
+        0.35,
+        0.21
+      ]
+    },
+    {
+      "cn": "江南·青团",
+      "en": "MUGWORT RICE CAKE",
+      "effect": "pastry",
+      "file": "plates/h6.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ],
+      "arc": [
+        0.4,
+        0.23
+      ]
+    },
+    {
+      "cn": "临安·竹海",
+      "en": "LIN’AN · BAMBOO",
+      "effect": "sunlight",
+      "file": "plates/h7.webp",
+      "ink": "dark",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ]
+    },
+    {
+      "cn": "杭州·丝绸",
+      "en": "HANGZHOU SILK",
+      "effect": "silk",
+      "file": "plates/h4.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ],
+      "arc": [
+        0.39,
+        0.22
+      ]
+    },
+    {
+      "cn": "上城·花灯",
+      "en": "FESTIVAL LANTERNS",
+      "effect": "embers",
+      "file": "plates/h5.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ]
+    },
+    {
+      "cn": "瓦上新雪",
+      "en": "FIRST SNOW",
+      "effect": "snow",
+      "file": "plates/h5.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ]
+    },
+    {
+      "cn": "断桥残雪",
+      "en": "LINGERING SNOW",
+      "effect": "snow",
+      "file": "plates/h7.webp",
+      "ink": "dark",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ]
+    },
+    {
+      "cn": "平湖秋月",
+      "en": "AUTUMN MOON",
+      "effect": "water",
+      "file": "plates/h8.webp",
+      "ink": "light",
+      "crop": [
+        0.003,
+        0.505,
+        0.497,
+        0.995
+      ],
+      "dx": 0.168
+    },
+    {
+      "cn": "建德·新安江",
+      "en": "JIANDE · XIN’AN RIVER",
+      "effect": "mist",
+      "file": "plates/h7.webp",
+      "ink": "dark",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ]
+    },
+    {
+      "cn": "淳安·千岛湖",
+      "en": "CHUN’AN · QIANDAO LAKE",
+      "effect": "sunlight",
+      "file": "plates/h7.webp",
+      "ink": "dark",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ]
+    },
+    {
+      "cn": "龙井·春芽",
+      "en": "SPRING BUDS",
+      "effect": "shoot",
+      "file": "plates/h8.webp",
+      "ink": "dark",
+      "crop": [
+        0.003,
+        0.005,
+        0.497,
+        0.495
+      ]
+    },
+    {
+      "cn": "西湖·初霁",
+      "en": "WINTER SKY",
+      "effect": "flight",
+      "file": "plates/h7.webp",
+      "ink": "dark",
+      "crop": [
+        0.017,
+        0.515,
+        0.352,
+        0.85
+      ]
+    },
+    {
+      "cn": "滨江·大莲花",
+      "en": "BINJIANG · LOTUS STADIUM",
+      "effect": "blueprint",
+      "file": "plates/h8.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ]
+    },
+    {
+      "cn": "大莲花·初灯",
+      "en": "THE LOTUS · FIRST LIGHT",
+      "effect": "lights",
+      "file": "plates/h8.webp",
+      "ink": "dark",
+      "crop": [
+        0.503,
+        0.005,
+        0.997,
+        0.495
+      ]
+    },
+    {
+      "cn": "钱江·夜色",
+      "en": "QIANJIANG · NIGHTFALL",
+      "effect": "blueprint",
+      "file": "plates/h8.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ]
+    },
+    {
+      "cn": "这里是",
+      "en": "THIS IS",
+      "effect": "skyline",
+      "file": "plates/h8.webp",
+      "ink": "light",
+      "crop": [
+        0.503,
+        0.505,
+        0.997,
+        0.995
+      ]
+    },
+    {
+      "cn": "杭州",
+      "en": "HANGZHOU",
+      "effect": "lake",
+      "file": "plates/h0.webp",
+      "ink": "light"
+    }
+  ]
+}

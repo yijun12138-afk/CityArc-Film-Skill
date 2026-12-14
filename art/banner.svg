@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 428" width="1440" height="428" role="img" aria-label="CityArc 万城一弧">
+<defs>
+<linearGradient id="sky" x1="0" y1="0.6" x2="1" y2="0.23"><stop stop-color="#062d2b"/><stop offset=".5" stop-color="#114340"/><stop offset="1" stop-color="#62978a"/></linearGradient>
+<linearGradient id="orb" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fce7ac"/><stop offset="1" stop-color="#f37641"/></linearGradient>
+<linearGradient id="field"><stop stop-color="#062725"/><stop offset="1" stop-color="#09413c"/></linearGradient>
+</defs>
+<rect width="1440" height="428" fill="url(#sky)"/>
+<circle cx="1080" cy="192" r="128" fill="url(#orb)"/>
+<path fill="#366962" d="M600 332L763 206l37 2 90-71 42 29 18-2 94 67 65-33 25 8 68-39 24 8 80-67 37 34 66-47 52 66v278H600Z"/>
+<path fill="#245852" d="M519 344l196-87 88 6 72-44 32-3 49-25 111 70 91-33 45 14 108-74 22 4 114-65v350H519Z"/>
+<path fill="#143f3f" d="M357 406Q564 368 724 277l38 6 99-49 36 8 71-29 99 67 84-16 139-40 34 7 148-55v260H357Z"/>
+<g transform="translate(1080 142)"><path stroke="#0f3530" stroke-width="2" d="M0-28V14"/><path d="M-12 2 q4.800000000000001 2 12 -7 q7.199999999999999 9 12 7 l-5 3 v10 h-14 v-10Z" fill="#092c2b"/><path d="M-7 5 h14" fill="none" stroke="#ffca84" stroke-width="1.1"/>
+<path d="M-13.95 14 q5.58 2 13.95 -7 q8.37 9 13.95 7 l-5 3 v10 h-17.9 v-10Z" fill="#092c2b"/><path d="M-8.95 17 h17.9" fill="none" stroke="#ffca84" stroke-width="1.1"/>
+<path d="M-15.9 26 q6.36 2 15.9 -7 q9.54 9 15.9 7 l-5 3 v10 h-21.8 v-10Z" fill="#092c2b"/><path d="M-10.9 29 h21.8" fill="none" stroke="#ffca84" stroke-width="1.1"/>
+<path d="M-17.85 38 q7.140000000000001 2 17.85 -7 q10.71 9 17.85 7 l-5 3 v10 h-25.700000000000003 v-10Z" fill="#092c2b"/><path d="M-12.850000000000001 41 h25.700000000000003" fill="none" stroke="#ffca84" stroke-width="1.1"/>
+<path d="M-19.8 50 q7.920000000000001 2 19.8 -7 q11.88 9 19.8 7 l-5 3 v10 h-29.6 v-10Z" fill="#092c2b"/><path d="M-14.8 53 h29.6" fill="none" stroke="#ffca84" stroke-width="1.1"/>
+<path d="M-21.75 62 q8.700000000000001 2 21.75 -7 q13.049999999999999 9 21.75 7 l-5 3 v10 h-33.5 v-10Z" fill="#092c2b"/><path d="M-16.75 65 h33.5" fill="none" stroke="#ffca84" stroke-width="1.1"/></g>
+<path fill="url(#field)" d="M434 448 Q1030 6 1560 382 L1500 480H434Z"/>
+<g fill="none" stroke="#f6d6a0" stroke-width="1.2"><path d="M427 456 Q1014 -165 1590 478" opacity="0.59"/>
+<path d="M412 456 Q1019 -143 1590 483" opacity="0.57"/>
+<path d="M397 456 Q1024 -121 1590 488" opacity="0.55"/>
+<path d="M382 456 Q1029 -99 1590 493" opacity="0.53"/>
+<path d="M367 456 Q1034 -77 1590 498" opacity="0.51"/>
+<path d="M352 456 Q1039 -55 1590 503" opacity="0.48"/>
+<path d="M337 456 Q1044 -33 1590 508" opacity="0.46"/>
+<path d="M322 456 Q1049 -11 1590 513" opacity="0.44"/>
+<path d="M307 456 Q1054 11 1590 518" opacity="0.42"/>
+<path d="M292 456 Q1059 33 1590 523" opacity="0.40"/>
+<path d="M277 456 Q1064 55 1590 528" opacity="0.38"/>
+<path d="M262 456 Q1069 77 1590 533" opacity="0.36"/>
+<path d="M247 456 Q1074 99 1590 538" opacity="0.34"/>
+<path d="M232 456 Q1079 121 1590 543" opacity="0.32"/>
+<path d="M217 456 Q1084 143 1590 548" opacity="0.30"/>
+<path d="M202 456 Q1089 165 1590 553" opacity="0.27"/>
+<path d="M187 456 Q1094 187 1590 558" opacity="0.25"/>
+<path d="M172 456 Q1099 209 1590 563" opacity="0.23"/>
+<path d="M157 456 Q1104 231 1590 568" opacity="0.21"/>
+<path d="M142 456 Q1109 253 1590 573" opacity="0.19"/></g>
+<g fill="#fff0ca" transform="translate(804,95)">
+<path id="v" d="M0 0Q13-3 23 3Q28-8 45-9Q30-6 24 8Q15 1 0 0"/>
+<path d="M-58 0q11-3 17 3q4-10 14-9q-11 3-13 13q-8-6-18-7M-20 34q7-4 18 0q3-8 16-8q-10 1-15 13q-5-5-19-5"/>
+</g>
+<g fill="#fbf1d9" font-family="Georgia,Times New Roman,serif">
+<text x="84" y="226" font-size="159" letter-spacing="-7">CityArc</text>
+<text x="95" y="306" font-size="42" font-family="Songti SC,Noto Serif CJK SC,SimSun,serif" letter-spacing="14">万城一弧</text>
+<text x="350" y="301" font-family="Arial,sans-serif" font-size="16" letter-spacing="5">FILM SKILL</text>
+</g>
+<path d="M93 83h50" stroke="#fa8b56" stroke-width="4"/>
+</svg>
